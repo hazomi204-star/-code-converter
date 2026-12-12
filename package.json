@@ -1,7 +1,7 @@
 {
-  "name": "transform",
+  "name": "nova-convert",
   "version": "2.0.0",
-  "description": "",
+  "description": "NOVA Convert — browser-based code and format converter",
   "main": "index.js",
   "scripts": {
     "start": "next start",
@@ -13,7 +13,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
+  "author": "NOVA Digital Studio",
   "license": "MIT",
   "dependencies": {
     "@tsuyoshiwada/htmltojsx": "^0.0.4",
